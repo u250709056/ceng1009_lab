@@ -1,4 +1,4 @@
-# # exercise2
+# # exercise1
 #
 # myList = [76, 92.3, "hello", True, 4,76]
 # myList.append("apple")
