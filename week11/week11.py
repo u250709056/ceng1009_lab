@@ -11,7 +11,7 @@
 #             print(i)
 #
 # fizzbuzz(16)
-import turtle
+
 
 
 # # exercise2
@@ -98,6 +98,7 @@ import turtle
 # wn.exitonclick()
 
 # # exercise7_mine
+# import turtle
 # def draw_square(t,size):
 #     for i in range(4):
 #         t.forward(size)
@@ -152,7 +153,7 @@ import turtle
 # wn.exitonclick()
 
 # # exercise7_lecture
-#
+# import turtle
 # def draw_square(t,size,filled):
 #     if filled:
 #         t.begin_fill()
