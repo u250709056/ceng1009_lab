@@ -99,15 +99,24 @@ import sys
 # print(check.read())
 # check.close()
 
-
-# #exercise8
 #
+# # # #exercise8 myself
+# #
 # def filter_even(filename):
 #     infile = open(filename, 'r')
 #     for line in infile:
 #         for word in line.split():
 #             if int(word) %2 == 0:
 #                 print(word)
+#     infile.close()
 #
 # filter_even('values.txt')
 
+# def filter_even(filename):
+#     with open(filename, "r") as file:
+#         for line in file:
+#             for item in line.split():
+#                 number = int(item)
+#                 if number % 2 == 0:
+#                     print(item)
+# filter_even("values.txt")
